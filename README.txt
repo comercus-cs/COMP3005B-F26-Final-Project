@@ -15,4 +15,5 @@ This is a solo project.
 4. Run 'python -m app.main'
 
 This is an ORM submission.
+
 Assumtions where made about what properties each table would need.
